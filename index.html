@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FSO positioning and web copy recommendations</title>
+<meta name="claude:search" content="An executive competitor audit for a financial services outsourcing web page. It shows where ten finance and accounting outsourcing providers rank on Google in the US, UK and Australia, how often AI assistants name and cite them across 65 answers, what buyers are told to check, and proposed positioning and web copy with a before and after hero. Styled as a teal and charcoal business report with bar charts and tables.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141a1a);--soft:light-dark(#f2f6f6,#1c2424);--ink:light-dark(#212121,#eef3f2);--mut:light-dark(#5f6b6a,#a6b3b1);--teal:#4DB6AC;--deep:light-dark(#2E7D78,#6fcfc5);--char:#212121;--line:light-dark(#dde5e4,#2c3837);--hl:light-dark(#e6f4f2,#1f3331)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800}
+h2{font-size:clamp(24px,3.2vw,34px);font-weight:700}
+h3{font-size:18px;font-weight:700}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.soft{background:var(--soft)}
+.dark{background:var(--char);color:#eef3f2;border:0}
+.dark .mut{color:#b5c2c0}
+.mut{color:var(--mut)}
+.lead{font-size:19px;max-width:70ch}
+.small{font-size:14px}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:22px;padding:12px 20px;max-width:1240px;margin:0 auto;white-space:nowrap}
+.nav a{color:var(--deep);text-decoration:none;font-weight:600;font-size:14px;flex:none}
+@media(max-width:900px){.nav{position:static}}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:60px}
+.hero{background:var(--char);color:#fff;padding:56px 0 64px;border:0}
+.hero .kick{color:var(--teal);font-weight:700;margin-bottom:12px}
+.hero .lead{color:#d6e0de}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.kpi b{display:block;font-family:Montserrat,sans-serif;font-size:38px;line-height:1;color:var(--deep);margin-bottom:6px}
+.kpi span{font-size:14.5px}
+.hero .kpi{background:#2b3232;border-color:#3a4443}.hero .kpi b{color:var(--teal)}.hero .kpi span{color:#d6e0de}
+.mock{border-radius:12px;overflow:hidden;border:1px solid #3a4443;background:#fff;color:#212121}
+.mock .bar{display:flex;gap:6px;padding:9px 12px;background:#e9eeee}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:#c4cccb}
+.mock .in{padding:22px 22px 24px}
+.mock .tag{font-size:12px;font-weight:700;color:#5f6b6a;margin-bottom:10px}
+.mock h4{font-family:Montserrat,sans-serif;font-size:22px;line-height:1.15;margin:0 0 10px}
+.mock p{font-size:14.5px;color:#3d4847;margin:0 0 14px}
+.mock .btn{display:inline-block;background:#2E7D78;color:#fff;font-weight:700;font-size:14px;padding:9px 14px;border-radius:6px}
+.mock.old .btn{background:#8a9594}
+.mock .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.mock .chips span{font-size:11.5px;border:1px solid #c9d2d1;border-radius:20px;padding:2px 8px;color:#5f6b6a}
+.mock .trust{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;padding-top:14px;border-top:1px solid #e3e9e8}
+.mock .trust span{font-size:11.5px;font-weight:700;background:#e6f4f2;color:#2E7D78;border-radius:4px;padding:3px 8px}
+.label{font-family:Montserrat,sans-serif;font-weight:700;font-size:14px;margin:0 0 8px;color:#d6e0de}
+.label.new{color:var(--teal)}
+.bars{display:grid;gap:8px;margin-top:10px}
+.br{display:grid;grid-template-columns:150px minmax(0,1fr) 36px;gap:10px;align-items:center;font-size:14.5px}
+.br .t{height:18px;background:var(--line);border-radius:4px;overflow:hidden}
+.br .t i{display:block;height:100%;background:var(--deep)}
+.br.ours{font-weight:700}.br.ours .t i{background:var(--teal)}
+.br.ten span:first-child::after{content:" ·";color:var(--teal);font-weight:800}
+.br .v{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid var(--line)}
+th{font-family:Montserrat,sans-serif;font-size:13px;background:var(--char);color:#fff}
+td:first-child{font-weight:700}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.us td{background:var(--hl)}
+mark{background:var(--hl);color:var(--ink);padding:0 3px;border-radius:3px;font-weight:700}
+.copy{border-left:4px solid var(--teal);padding:4px 0 4px 18px;margin:0 0 16px}
+.copy .h{font-family:Montserrat,sans-serif;font-weight:700;font-size:20px;line-height:1.2;margin-bottom:6px}
+.why{font-size:14px;color:var(--mut);margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.steps div{padding:18px;border-right:1px solid var(--line);background:var(--bg)}
+.steps div:last-child{border-right:0}
+.steps b{display:block;color:var(--deep);font-family:Montserrat,sans-serif}
+.blank{border:1px dashed var(--deep);border-radius:8px;padding:12px 14px;color:var(--mut);font-size:15px}
+.tl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid #3a4443}
+.tl b{color:var(--teal);font-family:Montserrat,sans-serif}
+ul{margin:0;padding-left:1.2em}li{margin-bottom:6px}
+.quote{border-left:4px solid var(--deep);padding:2px 0 2px 16px;margin:0 0 14px;font-size:15.5px}
+.quote cite{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:4px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--mut)}.stack td:empty{display:none}.br{grid-template-columns:105px minmax(0,1fr) 30px}.tl div{grid-template-columns:1fr}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kick">FSO competitor audit · December 2026</div>
+    <h1>What the leading finance outsourcing providers do to win on Google and in AI answers, and how we apply it</h1>
+    <p class="lead">We measured where 10 finance and accounting outsourcing providers rank on Google in the US, UK and Australia, and how often five AI assistants name them across 65 buyer answers. Google results for these terms are scattered across local firms, "top 10" lists and directories. AI answers go to the providers that publish those lists, show certifications and say exactly who they serve. Those are the lessons the new FSO page and our visibility plan are built on.</p>
+    <div class="g4" style="margin:28px 0 0">
+      <div class="kpi"><b>24 of 65</b><span>AI answers that name QX Global, the most-recommended provider in our set.</span></div>
+      <div class="kpi"><b>16 of 65</b><span>AI answers that cite QX's own "top 10 providers" posts. Publishing comparisons is how it gets named.</span></div>
+      <div class="kpi"><b>25 of 65</b><span>AI answers that tell buyers to check for SOC 2. 17 mention ISO 27001.</span></div>
+      <div class="kpi"><b>26 of 65</b><span>AI answers that weigh time-zone overlap, which is our clearest edge.</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav"><div class="scroll">
+  <a href="#google">Google rankings</a>
+  <a href="#domains">What they rank for</a>
+  <a href="#ai">AI answers</a>
+  <a href="#criteria">What buyers are told</a>
+  <a href="#position">Positioning</a>
+  <a href="#copy">Web copy</a>
+  <a href="#plan">Visibility plan</a>
+  <a href="#messaging">How they sell</a>
+</div></nav>
+
+<section id="google">
+  <div class="wrap">
+    <h2>On Google, these searches belong to local firms, lists and directories</h2>
+    <p class="lead">Of the 10 providers, only QX, Corient, Azets and BDO appear in the top results, and only for one or two terms each. Most slots go to local CPA firms, "top 10" articles and directories such as Clutch and RevenueBase. Google shows an AI Overview at the top of almost every one of these searches.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Search term</th><th>Market</th><th>Who holds the top spots</th><th>Of our 10</th></tr></thead>
+      <tbody id="serp"></tbody>
+    </table>
+    </div>
+    <p class="small mut" style="margin-top:10px">Source: Ubersuggest SERP snapshots (dates in table). Monthly searches where known: "accounting services outsourcing" 2,900 (US), "accounting outsourcing firms" 880 (US), "finance and accounting outsourcing" 210 (US), "accounting and outsourcing" 590 (UK), "outsourced accounting services uk" 70 (UK). Head terms are small, so most buyers reach providers through lists, directories and AI answers.</p>
+
+    <div class="g2" style="margin-top:28px">
+      <div class="card">
+        <h3>Early signal: Afrishore already ranks for AI-style questions</h3>
+        <p class="small">Our finance pages are already appearing in the US for long, conversational questions, the format Google's AI Mode sends to search (Google Search Console, 90 days):</p>
+        <ul class="small">
+          <li>"which firms offer outsourced financial controller services with month-end close ownership?" position 5 (bookkeeping page)</li>
+          <li>"which finance and accounting outsourcing partners help financial services companies improve reconciliation accuracy" position 5 (FSO page)</li>
+          <li>"best south african outsourcing companies for financial services operations" position 1 (FSO page)</li>
+          <li>"financial services outsourcing south africa" 15 US impressions, position 12.5 (FSO page)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What this means</h3>
+        <p class="small">Ranking the hub page for a 210-search term would bring a handful of clicks a month. The bigger prize is being named in the lists, directories and AI answers that buyers actually read. A clear, specific page helps there too, because AI quotes pages that say exactly who a service is for and how it is checked.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="domains" class="soft">
+  <div class="wrap">
+    <h2>What drives their search traffic: guides and "best of" lists, not service pages</h2>
+    <p class="lead">The offshore specialists earn traffic through blogs, especially comparison lists of providers, which AI then cites. Their service pages rank for small terms only. The large firms' traffic is tax and audit news, not outsourcing.</p>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Domain</th><th>Ranking keywords</th><th>Est. monthly visits</th><th>Domain authority</th><th>Linking domains</th><th>Where the traffic comes from</th></tr></thead>
+      <tbody id="dom"></tbody>
+    </table>
+    </div>
+    <p class="small mut" style="margin-top:10px">Source: Ubersuggest domain overview, November 2026, US index except Azets (UK index). Visits are Ubersuggest estimates; use them for comparison, not as exact figures. Service-page rankings: BDO's F&amp;A page sits at positions 6 to 12 for "outsourced finance" and "finance and accounting outsourcing"; Corient's UK page at 5 for "outsourced accounting services uk"; Azets at 4 to 9 for UK bookkeeping terms.</p>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>AI names the providers that publish comparisons and show certifications</h2>
+    <p class="lead">We asked 15 buyer questions (US, UK, Australia, South Africa, accountancy firms, regulated finance, AP, month-end close, certifications) across ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode: 65 answers on 16 Dec. Google showed an AI Overview for 7 of the 15.</p>
+    <div class="g2">
+      <div>
+        <h3>Answers naming each provider (of 65)</h3>
+        <div class="bars" id="aibars"></div>
+        <p class="small mut" style="margin-top:10px">A teal dot marks the 10 providers in this audit. SoluGrowth, Workforce Africa and Azets were named in none.</p>
+      </div>
+      <div>
+        <h3>Sites AI cites most (answers citing)</h3>
+        <div class="bars" id="citebars"></div>
+        <p class="small" style="margin-top:14px"><strong>How QX wins:</strong> AI cites QX's own comparison posts, such as "Top 10 best accounting outsourcing firms in the UK" and "Top 10 best providers of outsourced bookkeeping services", and those posts list QX. Corient ("7 best UK accounting outsourcing firms", "10 best AP outsourcing companies in the USA") and MyCPE ("India vs Philippines vs South Africa offshore accounting for UK firms") do the same.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:36px">Who wins each question</h3>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Buyer question</th><th>Answers</th><th>Most named</th></tr></thead>
+      <tbody id="qs"></tbody>
+    </table>
+    </div>
+
+    <h3 style="margin-top:36px">AI already describes South Africa as our position</h3>
+    <div class="g3">
+      <div class="quote">"South Africa shines for senior technical accounting and close leadership."<cite>Google AI Mode</cite></div>
+      <div class="quote">"South Africa stands out for senior controllers, IFRS/audit-heavy work, and UK/European overlap."<cite>Google AI Overviews</cite></div>
+      <div class="quote">"South Africa is worth paying extra for when real-time collaboration and experienced client-facing staff are priorities."<cite>Perplexity</cite></div>
+    </div>
+    <p class="small mut">The providers AI recommends for South Africa are staffing firms: TOA Global, Accountant Staff, Cloud Accountant Staffing, Sourcefit, DUX Partners. None of them is a managed delivery operation with chartered-accountant review. That gap is ours to fill.</p>
+  </div>
+</section>
+
+<section id="criteria" class="soft">
+  <div class="wrap">
+    <h2>What AI tells buyers to check, and where the new page answers it</h2>
+    <p class="lead">These themes come up again and again in the 65 answers. They are the checklist a buyer arrives with, so the page should answer each one plainly.</p>
+    <div class="g2">
+      <div class="bars" id="themes"></div>
+      <div>
+        <table>
+          <thead><tr><th>Buyer check</th><th>Where the new page answers it</th></tr></thead>
+          <tbody>
+            <tr><td>Software platforms</td><td>Platform logos near the top</td></tr>
+            <tr><td>Qualified accountants</td><td>Named CA(SA) review step</td></tr>
+            <tr><td>Dedicated staff</td><td>Dedicated professional in the hero</td></tr>
+            <tr><td>References, case studies</td><td>Proof strip of delivery commitments</td></tr>
+            <tr><td>Time-zone overlap</td><td>"Your business hours" in the hero</td></tr>
+            <tr><td>Continuity</td><td>Same person, documented cover for leave</td></tr>
+            <tr><td>Security and certifications</td><td>Trust strip + security and compliance page</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="position">
+  <div class="wrap">
+    <h2>Position: senior, chartered-accountant-reviewed finance support on your hours, with certified controls</h2>
+    <p class="lead">India and Philippines providers sell scale and savings. US and UK firms (RSM, BDO, Azets) sell advisory at onshore prices. South African competitors are staffing firms. Nobody combines a dedicated professional, qualified review, time-zone fit and certified controls. We have all four.</p>
+    <div class="g4" style="margin-top:20px">
+      <div class="card"><h3>Same person every month</h3><p class="small">Answers the turnover and continuity concern raised in 22 of 65 answers.</p></div>
+      <div class="card"><h3>Reviewed by a CA(SA)</h3><p class="small">Matches AI's framing of South Africa as senior, controller-level and review-heavy.</p></div>
+      <div class="card"><h3>Works your day</h3><p class="small">Full UK working day and the US East Coast morning. Time zones come up in 26 of 65 answers.</p></div>
+      <div class="card"><h3>Certified controls</h3><p class="small">PCI DSS compliant, ISO 27001 certified, POPIA and GDPR. Compliance-led buyers in the UK and Australia look for this first.</p></div>
+    </div>
+    <div class="g2" style="margin-top:28px">
+      <div>
+        <h3>Compliance stays, as proof rather than the headline</h3>
+        <p>UK and Australian buyers are compliance-led, and AI checks for certifications in a large share of answers. The change is order: the outcome goes in the headline, and compliance follows immediately in the subline and a named trust strip, backed by the security and compliance page with each certificate's auditor and scope.</p>
+        <p class="small mut">Wording note: HIPAA comes off the FSO page until it is issued, matching the security and compliance page, which lists it as "when issued". We do not hold SOC 2, which US buyers ask about most (25 of 65 answers).</p>
+      </div>
+      <div class="card">
+        <h3>Lead buyer: recommendation</h3>
+        <p class="small">Lead with <strong>finance leaders at growing UK, US and Australian businesses</strong> who need one or two people. Accountancy firms get their own card: QX, Outbooks, Corient, TOA Global and MyCPE already dominate both Google and AI for that buyer. Regulated finance teams also get their own card. AI sends those buyers to Genpact, WNS and Accenture today, so our regulated-finance claims need to be specific to be noticed.</p>
+        <p class="small">This follows the FSO brief: growing businesses first, then accounting firms, then lenders, insurers and fund administrators.</p>
+        <p class="small mut">Keyword guardrail: the page keeps "financial services outsourcing". Other finance terms belong to our blog and accounting pages, so the pages don't compete with each other.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="copy" class="soft">
+  <div class="wrap">
+    <h2>Proposed web copy, section by section</h2>
+    <p class="lead mut">Draft wording for review, built from the FSO deck, rate card and brief.</p>
+    <div class="dark" style="border-radius:12px;padding:24px;margin:8px 0 32px">
+    <div class="g2">
+        <div>
+          <p class="label">Today</p>
+          <div class="mock old"><div class="bar"><i></i><i></i><i></i></div><div class="in">
+            <h4>Financial Services Outsourcing</h4>
+            <p>Dedicated South African finance and accounting teams for regulated workflows, built around CA(SA) oversight, HIPAA, PCI, GDPR, and POPIA-aware controls, and KYC/AML documentation discipline.</p>
+            <span class="btn">Discuss compliance-ready finance capacity</span>
+          </div></div>
+        </div>
+        <div>
+          <p class="label new">Proposed: outcome first, compliance kept as proof</p>
+          <div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="in">
+            <div class="tag">For finance leaders and accounting firms in the UK, US and Australia</div>
+            <h4>Financial Services Outsourcing: A Qualified Accountant on Your Team in Four Weeks</h4>
+            <p>The same South African finance professional every month, reviewed by a chartered accountant, working in your Xero or QuickBooks during your business hours, with PCI DSS and ISO 27001 certified controls. Start with one person, from $2,000 a month.</p>
+            <span class="btn">Scope your first finance hire</span>
+            <div class="trust"><span>PCI DSS compliant</span><span>ISO 27001 certified</span><span>POPIA + GDPR (UK IDTA, SCCs)</span><span>CA(SA) reviewed</span><span>From $2,000 a month</span></div>
+          </div></div>
+        </div>
+      </div>
+      </div>
+    <div class="g2">
+      <div>
+        <h3>1. Hero</h3>
+        <div class="copy">
+          <div class="h">Financial Services Outsourcing: A Qualified Accountant on Your Team in Four Weeks</div>
+          <p>The same South African finance professional every month, reviewed by a chartered accountant, working in your Xero or QuickBooks during your business hours, with PCI DSS and ISO 27001 certified controls. Start with one person, from $2,000 a month.</p>
+          <p><strong>Button:</strong> Scope your first finance hire · <strong>Second link:</strong> See our certifications</p>
+          <p><strong>Trust strip:</strong> PCI DSS compliant · ISO 27001 certified · POPIA + GDPR · CA(SA) reviewed · Certified on QuickBooks Online, Xero, Bill.com, Gusto and ADP</p>
+        </div>
+        <h3 style="margin-top:24px">2. Sound familiar?</h3>
+        <div class="copy"><ul>
+          <li>Your controller is coding invoices instead of forecasting.</li>
+          <li>Month-end slips every time someone is on leave.</li>
+          <li>You've hired for the same AP role twice this year.</li>
+          <li>Peak season means turning away client work.</li>
+          <li>You need offshore help, but your auditors and regulators need a clean trail.</li>
+        </ul></div>
+        <h3 style="margin-top:24px">3. What changes</h3>
+        <div class="copy"><ul>
+          <li><strong>Month-end closes on schedule</strong>, even when someone is away.</li>
+          <li><strong>Receivables get chased every week</strong>, not when someone finds time.</li>
+          <li><strong>Your senior people get back to analysis</strong> and advice.</li>
+          <li><strong>One person learns your books</strong> and stays on them.</li>
+        </ul></div>
+      </div>
+      <div>
+        <h3>4. Choose your starting point</h3>
+        <div class="g3" style="grid-template-columns:1fr">
+          <div class="card"><h3>Growing businesses</h3><p class="small"><strong>A finance function that keeps up with growth, one hire at a time.</strong> Bookkeeping, AP and AR, payroll support, month-end close and management accounts.</p></div>
+          <div class="card"><h3>Accounting firms</h3><p class="small"><strong>Take on more clients in peak season without hiring locally.</strong> A dedicated accountant inside your processes and software, reviewed before it reaches you.</p></div>
+          <div class="card"><h3>Lenders, insurers and fund administrators</h3><p class="small"><strong>Offshore capacity with the audit trail your regulator expects.</strong> KYC/AML documentation handoffs, controlled system access, PCI DSS and POPIA/GDPR-compliant data handling, documented escalation.</p></div>
+        </div>
+        <h3 style="margin-top:24px">5. Pricing, plainly</h3>
+        <div class="copy">
+          <div class="h">One dedicated professional, one monthly rate</div>
+          <p>From $2,000 a month for a bookkeeper, up to $6,000 for a senior accountant or fractional CFO. Every rate includes CA(SA) quality oversight, platform certification and monthly reporting.</p>
+        </div>
+        <p class="why">Why: Azets sells fixed monthly packages and some offshore staffing firms publish starting rates, which AI repeats in its answers. A clear starting price answers "what does it cost?" before the call. Rates from the FSO rate card.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:32px">6. How quality is checked</h3>
+    <div class="steps">
+      <div><b>Prepared</b>Your dedicated accountant does the work in your systems.</div>
+      <div><b>Reviewed</b>A CA(SA) checks it before it leaves us.</div>
+      <div><b>Delivered</b>It reaches you on the agreed close timeline.</div>
+      <div><b>Audited</b>Quarterly quality reviews and a clear escalation path.</div>
+    </div>
+
+    <div class="g3" style="margin-top:28px">
+      <div><h3>7. Security and compliance</h3><p class="small">Keep a full section, now with proof: one card per certificate naming the auditor, scope and validity, linking to the security and compliance page. Controlled access, in-office delivery, documented handoffs.</p></div>
+      <div><h3>8. Proof strip</h3><p class="small">Same person on your account every month · CA(SA) review before delivery · Quarterly quality audits · Defined monthly close timelines · Live within four weeks of contract.</p></div>
+      <div><h3>9 to 11. Kept, moved lower</h3><p class="small">Workstreams list, "Live in four weeks" steps, FAQ. Add "What does it cost?", "Can I start with one person?" and "Are you SOC 2 or ISO 27001 certified?" with a straight answer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="plan">
+  <div class="wrap">
+    <h2>Visibility plan: get onto the lists AI reads</h2>
+    <div class="g3">
+      <div class="card"><h3>1. Directories and lists</h3><p class="small">Get Afrishore FSO onto Clutch's finance and accounting outsourcing category and RevenueBase, and pitch the "best offshore accounting" lists that rank and get cited (Pacific ABS, accountingwebsites.org, Hammerjack for Australia, Stellarwiz for the UK).</p></div>
+      <div class="card"><h3>2. Our own comparison content</h3><p class="small">QX, Corient and MyCPE get cited mainly through comparison posts. Candidate topics: "South Africa vs Philippines vs India for offshore accounting" (an exact AI question we tested; we own no finance version) and a guide to choosing an offshore finance partner. Subject to a demand check before writing.</p></div>
+      <div class="card"><h3>3. The page itself</h3><p class="small">The rewrite gives AI quotable facts: who it's for, the CA(SA) review step, hours, certifications, the starting price. We'll re-run the same 15 questions monthly to track the effect.</p></div>
+    </div>
+    <div class="card" style="margin-top:20px">
+      <h3>For discussion: SOC 2</h3>
+      <p class="small" style="margin:0">SOC 2 came up in 25 of 65 answers, mostly for US buyers, and competitors such as TOA Global are described with it. We hold PCI DSS and ISO 27001, which covers UK and Australian buyers well. Whether a SOC 2 Type II report is worth pursuing for the US market is a leadership decision; this audit only shows the demand signal.</p>
+    </div>
+  </div>
+</section>
+
+<section id="messaging" class="soft">
+  <div class="wrap">
+    <h2>How the 10 providers sell</h2>
+    <div class="scroll">
+    <table class="stack">
+      <thead><tr><th>Provider</th><th>Who it's for</th><th>Hero promise</th><th>Proof shown</th><th>Offer shape</th></tr></thead>
+      <tbody id="comp"></tbody>
+    </table>
+    </div>
+    <p class="small mut" style="margin-top:10px">Competitor figures are as stated on their own pages, 16 Dec 2026, not independently verified.</p>
+  </div>
+</section>
+
+<footer style="padding:28px 0 40px;border-top:1px solid var(--line)">
+  <div class="wrap">
+    <p class="mut small" style="margin:0">Method. Google: Ubersuggest SERP snapshots (Sep to Dec 2026) and Google Search Console. Domains: Ubersuggest, November 2026. AI: MentionScout, 15 buyer questions, 65 answers across ChatGPT, Gemini, Perplexity, Google AI Overviews and Google AI Mode, 16 Dec 2026. Answers vary run to run, so read the counts as a baseline, not a precise share. Afrishore service details are taken from the FSO deck, rate card and FSO brief.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const serp=[
+    ["finance and accounting outsourcing","US","sdocpa (local CPA), Pacific ABS \"Top 10\" list, AccountsJunction, Institution list, RevenueBase and Clutch directories","BDO's F&A page at 12","12 Oct"],
+    ["outsourced accounting services","US","Local NY CPA, Wikipedia, outsourcedaccountants.us, map pack","None","10 Nov"],
+    ["accounting outsourcing companies","US","Map pack (3 local firms), AI Overview, \"6 best\" list (mymillennialguide)","None","16 Dec"],
+    ["offshore accounting services","US","Near (staffing blog), QX, accountingwebsites.org \"Top 8\" list, Pacific ABS list, Cherry Bekaert, Baker Tilly","QX at 3","13 Sep"],
+    ["outsourced bookkeeping services","US","Local CPA pages, map pack, Basis365 list, 5 RevenueBase directory pages","None","21 Oct"],
+    ["outsourced accounts payable services","US","Yooz (AP software), Insignia, Ardem, GPMJ blogs","None","24 Nov"],
+    ["outsourced controller services","US","US CPA firms only: Grassi, Adams Brown, Rubino, BPM, Wipfli","None","13 Dec"],
+    ["accounting services outsourcing (2,900/mo)","US","QX's own \"Top 10 outsourced accounting services\" list at 5","QX at 5","Nov"],
+    ["accounting outsourcing uk","UK","BDO UK, Stellaripe, Outbooks, Doshi, Blick Rothenberg","None (BDO UK is a sister firm of BDO USA)","16 Dec"],
+    ["outsourced bookkeeping uk","UK","Outbooks, BDO UK, Ratiobox, Azets, Blick Rothenberg, Corient blog","Azets at 4, Corient at 10","9 Dec"],
+    ["outsourced accounting services uk","UK","Morton Baxter, Forrester Boyd, Unbiased, Azets PDF, AdvanceTrack, Corient blog","Corient page at 5, Azets at 9","2 Oct"],
+    ["outsourced accounting services australia","AU","Grant Thornton AU, Accounting Gurus, map pack incl. Outbooks AU","None","16 Dec"],
+    ["offshore accounting australia","AU","Aone \"10 best\" list, Manta, Hammerjack \"9 trusted partners\" list","None","16 Dec"]
+  ];
+  document.getElementById('serp').innerHTML=serp.map(r=>`<tr><td>${esc(r[0])}<div class="small mut" style="font-weight:400">${esc(r[4])}</div></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
+
+  const dom=[
+    ["SoluGrowth",46,22,16,2351,"Very small footprint"],
+    ["Outsource SA",15,38,8,84,"Very small footprint in the US index"],
+    ["Workforce Africa",358,103,18,1428,"Down from about 600 a month in Mar 2025"],
+    ["QX Global",872,1445,24,1413,"CPA-firm blogs (\"what is CAAS\") and its own \"Top 10\" lists of outsourcing providers"],
+    ["Corient",2546,2506,52,1627,"Accounting glossary blogs (closing the books, IFRS, double entry); peaked at 11,130 in Sep"],
+    ["Personiv",18,324,31,2719,"Brand searches and a cost-savings calculator; down from 1,457 in Dec 2024"],
+    ["1840 & Co",1767,1584,32,1180,"BPO guides and \"best X companies\" lists across many services"],
+    ["Azets (UK)",9332,22089,46,5800,"UK tax guides and office pages"],
+    ["RSM US",13562,100895,60,17965,"Tax and accounting-standards insights"],
+    ["BDO USA",12315,104149,64,19677,"Tax news and brand searches"]
+  ];
+  const f=n=>n.toLocaleString('en-US');
+  document.getElementById('dom').innerHTML=dom.map(r=>`<tr${r[6]?' class="us"':''}><td>${esc(r[0])}</td><td class="n">${f(r[1])}</td><td class="n">${f(r[2])}</td><td class="n">${r[3]}</td><td class="n">${f(r[4])}</td><td>${esc(r[5])}</td></tr>`).join('');
+
+  const ten=new Set(["QX Global","Corient","BDO","Personiv","RSM","1840 & Co","Outsource SA","SoluGrowth","Afrishore"]);
+  const ai=[["QX Global",24],["TOA Global",18],["Genpact",17],["WNS",16],["Pilot",13],["Outbooks",13],["Accenture",13],["Infosys BPM",12],["MYCPE ONE",11],["inDinero",11],["Corient",7],["BDO",7],["Personiv",6],["RSM",6],["Accountant Staff",6],["1840 & Co",2],["Outsource SA",1],["SoluGrowth",0]];
+  const bar=(rows,max,cls)=>rows.map(([n,v])=>`<div class="br${n==='Afrishore'?' ours':''}${cls&&ten.has(n)&&n!=='Afrishore'?' ten':''}"><span>${esc(n)}</span><span class="t"><i style="width:${(v/max*100).toFixed(1)}%"></i></span><span class="v">${v}</span></div>`).join('');
+  document.getElementById('aibars').innerHTML=bar(ai,24,true);
+  const cite=[["QX (2 domains)",16],["my-cpe.com",12],["Corient (2 domains)",6],["helpware.com",6],["toaglobal.com",5],["acculinkcpa.com",5],["korebpo.com",5],["genpact.com",4],["revenuebase.ai",4],["gartner.com",4],["auxis.com",4],["dux-partners.com",3],["accountantstaff.com",3]];
+  document.getElementById('citebars').innerHTML=cite.map(([n,v])=>`<div class="br${n.startsWith('afrishore')?' ours':''}"><span>${esc(n)}</span><span class="t"><i style="width:${(v/16*100).toFixed(1)}%"></i></span><span class="v">${v}</span></div>`).join('');
+
+  const qs=[
+    ["Top finance and accounting outsourcing companies in 2026",4,"Genpact, Accenture, WNS, Infosys BPM, Deloitte"],
+    ["Best F&A outsourcing for a US mid-sized business (AP)",5,"RSM, BDO, inDinero, Genpact, WNS"],
+    ["Best outsourced accounting and bookkeeping for US SMBs",4,"Pilot, inDinero, Kruze, Bookkeeper360"],
+    ["Best outsourced accounts payable providers",5,"Genpact, WNS, Infosys BPM, QX, Accenture"],
+    ["Outsourced month-end close and controller services",4,"Pilot, Graphite Financial, Kruze, inDinero"],
+    ["Offshore staffing for US CPA firms in tax season",4,"QX, TOA Global, MyCPE, Unison Globus"],
+    ["Offshore providers for regulated firms (lenders, insurers)",5,"Genpact, Accenture, WNS, EXL, Helpware"],
+    ["F&A providers with SOC 2 or ISO 27001 for lenders, fintechs",5,"QX, Genpact, WNS, EXL"],
+    ["Best offshore bookkeeping for UK small businesses",4,"Outbooks, MyCPE, Corient, QX"],
+    ["Outsourced accounting for UK accountancy firms",4,"Outbooks (4 of 4), Corient, QX"],
+    ["Offshore finance staff for Australian businesses",4,"TOA Global (4 of 4), Outbooks (4 of 4), Cloudstaff"],
+    ["South Africa vs Philippines vs India for offshore accounting",5,"TOA Global, MyCPE, Accountant Staff, QX"],
+    ["Offshore bookkeeping teams based in South Africa",4,"Accountant Staff, DUX Partners, 1840, Outsource SA"],
+    ["Dedicated offshore accountant in Xero/QuickBooks on your hours",4,"No clear leader (Corient, TOA Global once each)"],
+    ["Is it worth outsourcing bookkeeping and AP offshore?",4,"Pilot, Personiv"]
+  ];
+  document.getElementById('qs').innerHTML=qs.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${r[1]}</td><td>${esc(r[2])}</td></tr>`).join('');
+
+  const th=[["Software platforms (Xero, QuickBooks, NetSuite)",38],["Qualified accountants (CPA, ACCA, CA)",35],["Dedicated staff",31],["English and communication",30],["References, case studies, reviews",29],["Time-zone overlap",26],["Data security and access controls",25],["SOC 2",25],["Attrition and continuity",22],["Quality review and accuracy",19],["ISO 27001",17],["GDPR",11]];
+  document.getElementById('themes').innerHTML=th.map(([n,v])=>`<div class="br" style="grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 54px"><span>${esc(n)}</span><span class="t"><i style="width:${(v/65*100).toFixed(1)}%"></i></span><span class="v">${v}/65</span></div>`).join('');
+
+  const c=[
+    ["SoluGrowth","Businesses of all sizes","Finance & accounting outsourcing solutions","None specific","Process towers (P2P, O2C, R2R)"],
+    ["Outsource SA","UK businesses","Single project to your entire finance function","None","Roles, not services, incl. a 2-person cover team"],
+    ["Workforce Africa","Global organisations","Scalable accounting workforce on demand","~50% cost cut, ~20 years","Service list"],
+    ["QX Global","UK and US accountancy firms only","Grow your firm without growing overheads","350+ firms, ISO 27001/9001, 0 breaches claim","Managed staff with four-eyed review"],
+    ["Corient","UK accountancy practices","Extend your team with HMRC-compliant support","600+ experts, ISO 27001, Cyber Essentials, up to 50% saving","White-label services; six pains as headings"],
+    ["Personiv","US finance departments","Save 50%+ with outsourced accounting teams","~40 years, Everest Group rating","Teams as small as one, US program manager"],
+    ["1840 & Co","Growing US businesses and firms","Build your global finance team","$195k/yr saved, 60+ hours/month freed","Dedicated roles by job title, live in 1-2 weeks"],
+    ["Azets UK","SMEs to groups, by stage","Outsourced accounting that adapts as you grow","80,000 UK clients, client quote","Modular packages, fixed monthly pricing"],
+    ["RSM US","Middle market","Outsourced accounting tailored for growth","Named case studies","Services + platform + phased transition"],
+    ["BDO USA","Finance leaders by industry","Strategic outsourcing for your goals","Industry list, video","Co-sourced or fully outsourced"]
+  ];
+  document.getElementById('comp').innerHTML=c.map(r=>`<tr${r[5]?' class="us"':''}>${r.slice(0,5).map(x=>`<td>${esc(x)}</td>`).join('')}</tr>`).join('');
+}
+</script>
+</body>
+</html>
